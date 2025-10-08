@@ -1,0 +1,15 @@
+package Operators;
+import java.util.Scanner;
+public class ComparisonOperators {
+	public static void main(String args[]) {
+		Scanner a=new Scanner(System.in);
+		int x=a.nextInt();
+		int y=a.nextInt();
+		System.out.println(x<y);
+		System.out.println(x>y);
+		System.out.println(x<=y);
+		System.out.println(x>=y);
+		System.out.println(x==y);
+		System.out.println(x!=y);
+	}
+}
